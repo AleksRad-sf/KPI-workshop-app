@@ -76,38 +76,7 @@ No authentication, backend, or real-time collaboration service is required for t
 - Browser `localStorage`
 - CSS using a Salesforce Help-inspired visual language
 
-## Getting started
-
-### Prerequisites
-
-- Node.js 18 or newer
-- npm
-
-### Install and run
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local URL displayed by Vite, typically `http://localhost:5173`.
-
-### Production build
-
-```bash
-npm run build
-npm run preview
-```
-
-## Project structure
-
-```text
-src/
-  data.js       Product definitions, discovery prompts, KPI defaults
-  main.jsx      React views and workshop interactions
-  style.css     Responsive application styling
-```
 
 ## Initial-version scope
 
-This project intentionally does not include user authentication, role-based permissions, real-time multi-user editing, AI KPI recommendations, external integrations, or advanced analytics. It focuses on an excellent facilitated workshop experience.
+This project intentionally does not include user authentication, role-based permissions, real-time multi-user editing, AI KPI recommendations, external integrations, or advanced analytics. It focuses on an smoothly facilitated workshop experience.
