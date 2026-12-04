@@ -21,9 +21,9 @@ The application contains three predefined team workspaces:
 
 | Product | Team | Focus |
 | --- | --- | --- |
-| Smart Home Thermostat | Team North | Comfort, energy savings, and automation |
-| Food Delivery App | Team East | Reliable delivery, marketplace value, and customer satisfaction |
-| Robot Vacuum Cleaner | Team West | Cleaning effectiveness, reliability, and time saved |
+| Smart Home Thermostat | Team 1 | Comfort, energy savings, and automation |
+| Food Delivery App | Team 2 | Reliable delivery, marketplace value, and customer satisfaction |
+| Robot Vacuum Cleaner | Team 3 | Cleaning effectiveness, reliability, and time saved |
 
 Each product includes its own product description, business context, target customers, problems, outcomes, and example discovery prompts.
 
