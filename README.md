@@ -27,6 +27,8 @@ The application contains three predefined team workspaces:
 
 Each product includes its own product description, business context, target customers, problems, outcomes, and example discovery prompts.
 
+<img width="1558" height="883" alt="image" src="https://github.com/user-attachments/assets/00bd91e2-dd7c-4767-abb7-fe2232c7f3a9" />
+
 ## Participant workflow
 
 Each workspace has four steps.
@@ -45,6 +47,8 @@ Each workspace has four steps.
    - Rationale
 4. **Challenge your KPIs** — Reflect on possible vanity metrics, unintended behavior, trade-offs, and the most important KPI.
 
+<img width="1622" height="796" alt="image" src="https://github.com/user-attachments/assets/0d5c452d-c8be-43f2-bf9a-c70db42a1aa3" />
+
 ## Facilitator features
 
 The facilitator dashboard provides a view across all teams. Facilitators can:
@@ -55,6 +59,8 @@ The facilitator dashboard provides a view across all teams. Facilitators can:
 - Record discussion notes, including strongest KPIs, improvement opportunities, potential vanity metrics, and missing measurements
 - Open each team’s presentation view
 
+<img width="1536" height="827" alt="image" src="https://github.com/user-attachments/assets/10199733-5fb6-42b6-a9b0-245bb7c212ee" />
+
 ## Presentation and export
 
 Each workspace has a presentation mode designed for sharing on a large screen. It summarizes the product, target customer, main problem, definition of success, KPIs, calculations, baselines, targets, and recorded risks.
@@ -63,19 +69,9 @@ Use **Print / Save PDF** in presentation mode to export a team’s work as a pri
 
 ## Data persistence
 
-Workshop data is stored in the browser with `localStorage`. Discovery answers, KPIs, reflections, team readiness, and facilitator feedback persist when the page is refreshed.
-
-No authentication, backend, or real-time collaboration service is required for this version. Data is intentionally structured by product workspace so a persistent backend can be added later.
+Workshop data is stored in the browser with `localStorage`. Discovery answers, KPIs, reflections, team readiness, and facilitator feedback persist when the page is refreshed. No authentication, backend, or real-time collaboration service is required for this version. Data is intentionally structured by product workspace so a persistent backend can be added later.
 
 > Note: Local browser data is specific to the browser and device being used. It is not shared automatically with other devices or users.
-
-## Tech stack
-
-- React
-- Vite
-- Browser `localStorage`
-- CSS using a Salesforce Help-inspired visual language
-
 
 ## Initial-version scope
 
